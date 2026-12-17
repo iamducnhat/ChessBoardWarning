@@ -1,0 +1,44 @@
+<svg width="470" height="470" viewBox="0 0 470 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">A moment before the move</title>
+  <desc id="desc">A knight on a blue chessboard. The sample readout shows a pointer moving from f3 to e5 and a reminder to double-check the move.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9ef"/><stop offset="1" stop-color="#f6ead7"/></linearGradient>
+    <pattern id="grain" width="23" height="19" patternUnits="userSpaceOnUse"><g stroke="#8f6635" opacity=".1" stroke-width=".8"><path d="M1 14h1m3-9h1m7 13h1m8-4h1M16 8h1M7 10h.6M19 4h1M8 16h1M12 3h.8"/></g></pattern>
+  </defs>
+  <rect width="470" height="470" fill="url(#paper)" rx="24"/>
+  <g transform="translate(235 151) rotate(-7) scale(.80)">
+    <rect x="-137" y="-119" width="277" height="275" rx="5" fill="#68421c" opacity=".09"/>
+    <rect x="-136" y="-125" width="272" height="272" rx="4" fill="#7b5835"/>
+    <rect x="-136" y="-130" width="272" height="274" rx="4" fill="#be9864"/>
+    <rect x="-136" y="-136" width="272" height="272" rx="4" fill="#f4e7c8" stroke="#dbcaad"/>
+    <g fill="#2343bc"><rect x="-96" y="-128" width="32" height="32"/><rect x="-32" y="-128" width="32" height="32"/><rect x="32" y="-128" width="32" height="32"/><rect x="96" y="-128" width="32" height="32"/><rect x="-128" y="-96" width="32" height="32"/><rect x="-64" y="-96" width="32" height="32"/><rect x="0" y="-96" width="32" height="32"/><rect x="64" y="-96" width="32" height="32"/><rect x="-96" y="-64" width="32" height="32"/><rect x="-32" y="-64" width="32" height="32"/><rect x="32" y="-64" width="32" height="32"/><rect x="96" y="-64" width="32" height="32"/><rect x="-128" y="-32" width="32" height="32"/><rect x="-64" y="-32" width="32" height="32"/><rect x="0" y="-32" width="32" height="32"/><rect x="64" y="-32" width="32" height="32"/><rect x="-96" y="0" width="32" height="32"/><rect x="-32" y="0" width="32" height="32"/><rect x="32" y="0" width="32" height="32"/><rect x="96" y="0" width="32" height="32"/><rect x="-128" y="32" width="32" height="32"/><rect x="-64" y="32" width="32" height="32"/><rect x="0" y="32" width="32" height="32"/><rect x="64" y="32" width="32" height="32"/><rect x="-96" y="64" width="32" height="32"/><rect x="-32" y="64" width="32" height="32"/><rect x="32" y="64" width="32" height="32"/><rect x="96" y="64" width="32" height="32"/><rect x="-128" y="96" width="32" height="32"/><rect x="-64" y="96" width="32" height="32"/><rect x="0" y="96" width="32" height="32"/><rect x="64" y="96" width="32" height="32"/></g>
+    <ellipse cx="4" cy="97" rx="81" ry="11" fill="#10122a" opacity=".23"/>
+    <g transform="translate(-86 -102) scale(1.64)"><g stroke="#17192b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="#fff4d9">
+      <path d="M36 26 Q31 16 34 5 L48 16 Q66 10 84 28 L77 28 Q91 37 96 52 L89 50 Q99 65 98 77 L92 72 L94 97 H28 Z" fill="#24233b"/>
+      <path d="M22 98 C24 78 51 72 50 47 Q46 56 34 57 L19 68 Q15 72 10 67 L5 60 Q3 56 7 51 L23 32 Q25 21 39 17 L50 4 L52 18 C78 24 82 51 83 75 Q83 87 89 98 Z"/>
+      <path fill="#b3b3cd" stroke="none" d="M53 24 Q80 39 81 76 L86 96 H36 Q68 75 63 45 Q60 32 53 24"/>
+      <path fill="#fff4d9" stroke-width="2.8" d="M50 47 Q53 39 59 37 M34 57 Q43 56 44 46 M9 65 L20 59"/>
+      <path d="M42 16 L47 11 L46 19 Z M28 33 L38 29 Q35 38 28 33Z" stroke-width="1.4" fill="#17192b"/>
+      <path d="M12 55 L15 52 M63 22 Q90 44 88 85" fill="none" stroke-width="3"/>
+      <path d="M21 95 H88 Q94 95 94 101 L99 110 V116 H11 V110 L16 101 Q16 95 21 95Z"/>
+      <path fill="#aaaac6" stroke="none" d="M73 97 H90 L96 110 H14 V114 H97 V109 L92 101 H73Z"/>
+      <path d="M17 103 H93" fill="none" stroke-width="3"/>
+    </g></g>
+  </g>
+  <rect width="470" height="470" fill="url(#grain)" rx="24"/>
+  <g transform="translate(235 352) scale(.84)" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(0 -41)">
+      <rect x="-91" y="-34" width="182" height="61" rx="15" fill="#312344" opacity=".07"/>
+      <rect x="-91" y="-38" width="182" height="60" rx="15" fill="#fffdf8" stroke="#d9cec0"/>
+      <g transform="translate(-68 -20)" fill="#292331"><rect width="24" height="24" rx="3"/><path fill="#fffdf8" d="M2 2h6v6H2zM16 2h6v6h-6zM9 9h6v6H9zM2 16h6v6H2zM16 16h6v6h-6z"/></g>
+      <g font-size="26" font-weight="600" fill="#241d25"><text x="-14" y="1">f3</text><text x="56" y="1">e5</text></g>
+      <path d="M10-7h22m-7-7 7 7-7 7" fill="none" stroke="#241d25" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(0 42)">
+      <rect x="-237" y="-29" width="474" height="67" rx="16" fill="#6b360d" opacity=".11"/>
+      <rect x="-237" y="-34" width="474" height="66" rx="16" fill="#ffd57b" stroke="#dda354"/>
+      <text y="7" fill="#291c0d" font-weight="600" font-size="24">Double-check your intended move</text>
+      <path d="M163 21l3 50 11-13 10 20 9-5-10-19 17-1Z" stroke="white" stroke-width="3.8" stroke-linejoin="round" fill="#1c1b22"/>
+    </g>
+  </g>
+</svg>

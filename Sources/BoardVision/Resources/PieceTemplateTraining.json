@@ -1,0 +1,23 @@
+{
+  "boards": [
+    {
+      "image": "ClassicStart",
+      "placement": "rnbqkbnrpppppppp................................PPPPPPPPRNBQKBNR",
+      "whiteAtBottom": true,
+      "excludedSquares": [],
+      "theme": "classic"
+    },
+    {
+      "image": "WalnutBoard",
+      "placement": "rnbqkb.rpppp.ppp............p......Pn........P..PPP...PPRNBQKBNR",
+      "whiteAtBottom": true,
+      "excludedSquares": [
+        "e4",
+        "e5",
+        "f3",
+        "f4"
+      ],
+      "theme": "walnut"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+.build/
+.swiftpm/
+dist/
+DerivedData/
+*.app/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+__pycache__/
+App/Stockfish/stockfish-runtime/
+*.tar.gz
+*.p8
+*.p12
+*.mobileprovision
+.env
